@@ -1,0 +1,19 @@
+# Entornos y cachés de Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.conda/
+
+# Salidas de video generadas por el script (no versionar videos)
+*_60fps.mp4
+*_120fps.mp4
+*.mp4
+*.mov
+*.mkv
+*.avi
+!examples/**
+
+# Archivos del sistema / editor
+.DS_Store
+.vscode/
